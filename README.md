@@ -359,4 +359,3 @@ docflow/
 
 ---
 
-*Built for the DocFlow Full Stack Assignment · April 2026*

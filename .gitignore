@@ -239,3 +239,7 @@ coverage.xml
 
 # Docker
 *.log
+
+/technical_report.pdf
+/LICENSE
+/sample_files/
